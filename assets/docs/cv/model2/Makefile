@@ -2,6 +2,8 @@ WIN_SUFFIX = .exe
 SHELL_SUFFIX = $(suffix $(SHELL))
 
 name=cv2
+# Use the current TeX Live etoolbox package before the legacy vendored copy.
+TEXINPUTS_OVERRIDE ?= /usr/share/texlive/texmf-dist/tex/latex/etoolbox//:
 ifeq ($(WIN_SUFFIX),$(SHELL_SUFFIX))
         os=windows
 	cmdsep=&
@@ -15,9 +17,9 @@ endif
 all: cv2.pdf cv2.en.pdf
 
 %.pdf: %.tex
-	pdflatex -interaction=nonstopmode $<
-	pdflatex -interaction=nonstopmode $<
-	pdflatex -interaction=nonstopmode $<
+	TEXINPUTS=$(TEXINPUTS_OVERRIDE) pdflatex -interaction=nonstopmode $<
+	TEXINPUTS=$(TEXINPUTS_OVERRIDE) pdflatex -interaction=nonstopmode $<
+	TEXINPUTS=$(TEXINPUTS_OVERRIDE) pdflatex -interaction=nonstopmode $<
 
 view: all
 	$(viewer) cv2.pdf
