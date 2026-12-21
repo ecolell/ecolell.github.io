@@ -33,32 +33,37 @@ h1 {
     -webkit-filter: grayscale(100%);
 }
 
+.social img {
+  display: block;
+  width: 23px;
+  height: 23px;
+  padding: 10px;
+  box-sizing: content-box;
+  filter: brightness(0) invert(1);
+}
+
 .social:hover {
     -webkit-filter: sepia(0%) blur(1px) brightness(1.05) contrast(1.23);
 }
 
 .github {
-  background: url("/assets/images/social.png") -546px -223px no-repeat;
+  background: #181717;
 }
 
 .linkedin {
-  background: url("/assets/images/social.png") -168px -331px no-repeat;
+  background: #0a66c2;
 }
 
 .twitter {
-  background: url("/assets/images/social.png") -546px -547px no-repeat;
-}
-
-.googleplus {
-  background: url("/assets/images/social.png") -61px -278px no-repeat;
+  background: #000;
 }
 
 .instagram {
-  background: url("/assets/images/social.png") -6px -331px no-repeat;
+  background: #e4405f;
 }
 
 .stackoverflow {
-  background: url("/assets/images/social.png") -330px -547px no-repeat;
+  background: #f48024;
 }
 
 .cv {
@@ -70,6 +75,3 @@ h1 {
   text-align: center;
 }
 
-.gratipay {
-  background: url("/assets/images/social.png") -114px -709px no-repeat;
-}
