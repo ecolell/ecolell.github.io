@@ -61,8 +61,13 @@ h1 {
   background: url("/assets/images/social.png") -330px -547px no-repeat;
 }
 
-.skype {
-  background: url("/assets/images/social.png") -438px -493px no-repeat;
+.cv {
+  background: #555;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 43px;
+  text-align: center;
 }
 
 .gratipay {
